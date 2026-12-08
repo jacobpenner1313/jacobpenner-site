@@ -108,6 +108,9 @@ footer{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px
 .ctrl button:hover{background:#0b0b0b;color:#fff}
 .ctrl button:disabled{opacity:.35;cursor:default;background:#fff;color:#0b0b0b}
 .count{font-size:14px;font-weight:700;min-width:4em;text-align:center;font-variant-numeric:tabular-nums}
+.impact{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--line);border-bottom:2px solid var(--line);padding-block:12px;margin:6px 0 16px}
+.impact b{font-size:clamp(34px,4vw,46px);line-height:1;font-weight:800;letter-spacing:-.02em;color:var(--emd);white-space:nowrap}
+.impact span{font-size:16px;font-weight:500;max-width:22em}
 @media(max-width:900px){.hero,.proj{grid-template-columns:minmax(0,1fr)}.hero-r,.shots,.mini,.slider{border-left:0;border-top:2px solid var(--line)}.intro,.res,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.offer{grid-template-columns:minmax(0,1fr)}.offer div{border-left:0;border-top:2px solid var(--line)}.offer div:first-child{border-top:0}.hero-r{grid-template-columns:minmax(0,1fr)}.ticket{order:2}.shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shots.mix{grid-template-columns:minmax(0,1fr)}.shots.stackcol,.shots.one,.shots.grid2{grid-template-columns:minmax(0,1fr)}.shots figcaption{font-size:13px}.res dl div{grid-template-columns:minmax(0,1fr);gap:2px}nav ul{gap:4px 14px}}
 </style>
@@ -166,6 +169,7 @@ footer{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px
     <div class="proj-t">
       <span class="tag live">Live · endlessstrength.app</span>
       <h3>Endless Strength training app</h3>
+      <div class="impact"><b>10 hrs</b><span>saved every week for a team of 20 athletes, about 30 minutes per athlete</span></div>
       <p>A coaching platform for an Olympic weightlifting club. Coaches write programs once; every athlete opens the app at the gym and sees that day's session with their own weights already worked out.</p>
       <ul>
         <li>Programs in percentages, RPE or fixed weights, converted to each athlete's numbers in kg or lb</li>
@@ -186,6 +190,7 @@ footer{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px
     <div class="proj-t">
       <span class="tag live">In use</span>
       <h3>All-in-one business hub</h3>
+      <div class="impact"><b>2.5 hrs</b><span>of admin work saved per manager, every week</span></div>
       <p>One home for running an insurance agency. Every tool, resource and number the team needs sits behind a single link, so nobody hunts through folders, inboxes or spreadsheets.</p>
       <ul>
         <li>Customizable dashboards and a live leaderboard for premium and applications</li>
@@ -207,6 +212,7 @@ footer{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px
     <div class="proj-t">
       <span class="tag live">In use</span>
       <h3>Client CRM with route planning</h3>
+      <div class="impact"><b>2 hrs</b><span>saved every week on planning field visits</span></div>
       <p>A client and lead system built for agents who work in the field. Each agent signs in with Google and sees only their own book of business, then plans the day's visits from the same screen.</p>
       <ul>
         <li>AI lead import: upload a PDF of mailers, web leads or checks and it becomes reviewed client records, with duplicates flagged</li>
